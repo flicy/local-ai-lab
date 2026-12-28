@@ -1,0 +1,15 @@
+.venv/
+models/
+adapters/
+private/
+*.safetensors
+*.gguf
+*.ckpt
+*.bin
+*.env*
+*.key
+*.pem
+*.sqlite*
+*.log
+__pycache__/
+.DS_Store

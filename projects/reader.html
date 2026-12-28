@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>随手查 · Local AI Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(92%,750px);font:16px/1.8 system-ui;color:#191f47;background:#f6f7fe}header{display:flex;align-items:center;justify-content:space-between;padding:32px 0 16px;border-bottom:1px solid #d6dbee;color:#445689;font-weight:650}small{letter-spacing:.05em;color:#486090}h1{font-size:clamp(30px,6vw,46px);margin:36px 0 0;line-height:1.35}p{margin:8px 0;color:#4e5979}form{display:flex;gap:8px;background:white;border:1px solid #cad0ed;padding:7px;border-radius:14px;margin:25px 0 12px;box-shadow:0 5px 20px #2335710a}input,button{border:none;font:inherit;border-radius:9px}input{padding:8px;flex:1;min-width:0}button{cursor:pointer;color:#304894;background:#e5ebff;padding:5px 12px;margin:3px;font-size:14px}form button{color:white;background:#253885;padding:8px 16px}button:hover{filter:brightness(.91)}article{margin:20px 0;padding:24px;border-radius:16px;background:white;border:1px solid #dfe2f1}article p{white-space:pre-wrap}h3{margin:0}a{color:#324ba3}footer{margin:25px 0;color:#5d6685;font-size:13px}b{color:#117154}
+</style>
+<header>LOCAL AI LAB　 /　01 <small><b>●</b>　仅本机</small></header><h1>翻一翻实验笔记</h1><p>问题交给本地模型，回答旁边保留原文。</p>
+<form><input id="q" aria-label="技术问题" maxlength="200" required placeholder="例如，LoRA 改了哪些参数？"><button>查笔记 ↗</button></form>
+<div id="tips"><button>微调效果如何？</button><button>LoRA 是什么？</button><button>测试集为什么要独立？</button><button>如何断网运行？</button></div>
+<main aria-live="polite"></main><footer>Qwen2.5 · 关键词检索 · 11 张技术卡片<br>不保存提问。外部来源仅在点击链接时访问。</footer>
+<script>
+const form=document.querySelector('form'),q=document.querySelector('#q'),out=document.querySelector('main')
+function add(p,t,s){let e=document.createElement(t);e.textContent=s;p.append(e);return e}
+document.querySelectorAll('#tips button').forEach(b=>b.onclick=()=>{q.value=b.innerText;form.requestSubmit()})
+form.onsubmit=async e=>{e.preventDefault();if(!q.value.trim()||form.busy)return;form.busy=true;out.textContent='正在本机查找…'
+try{const r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:q.value})});if(!r.ok)throw Error();const a=await r.json();out.textContent=''
+const box=add(out,'article','');add(box,'small',a.route?'LoRA 建议栏目 · '+a.route:'关键词检索');add(box,'p',a.answer);if(a.evidence.length)add(box,'small',a.mode==='excerpt'?'模型摘句已核对原文。':'摘句未通过逐字核对，已展示整张原文卡片。')
+for(const c of a.evidence){let card=add(out,'article','');add(card,'small','原文 · '+c[0]);add(card,'h3',c[1]);if(c[3]!==a.answer)add(card,'p',c[3]);let link=add(card,'a','查看来源 ↗');link.href=c[4];link.target='_blank';link.rel='noreferrer'}}
+catch{out.textContent='本地服务未响应，请检查启动窗口。'}finally{form.busy=false}}
+</script></html>

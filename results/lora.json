@@ -1,0 +1,337 @@
+{
+  "model": "lora",
+  "load_s": 1.276,
+  "n": 32,
+  "hits": 23,
+  "median_ms": 62.2,
+  "peak_gb": 1.105,
+  "probe": {
+    "output": "微调",
+    "ms": 69.66,
+    "tokens": 3,
+    "tps": 124.44,
+    "peak_gb": 1.095
+  },
+  "cases": [
+    {
+      "query": "为什么上下文越长机器越吃内存",
+      "label": "部署",
+      "correct": true,
+      "output": "部署",
+      "ms": 62.91,
+      "tokens": 2,
+      "tps": 151.09,
+      "peak_gb": 1.1
+    },
+    {
+      "query": "四种类别数量悬殊只算总体准确率够吗",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 59.67,
+      "tokens": 2,
+      "tps": 181.36,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "每次只能放一条数据怎么模拟大批次更新",
+      "label": "微调",
+      "correct": false,
+      "output": "评测",
+      "ms": 63.57,
+      "tokens": 2,
+      "tps": 163.39,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "只动很少的参数能学会工单分类吗",
+      "label": "微调",
+      "correct": true,
+      "output": "微调",
+      "ms": 70.65,
+      "tokens": 3,
+      "tps": 135.21,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "我想看到答案对应的原始页码",
+      "label": "检索",
+      "correct": true,
+      "output": "检索",
+      "ms": 58.68,
+      "tokens": 2,
+      "tps": 201.54,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "如何排除考试题在训练时已经出现过",
+      "label": "评测",
+      "correct": false,
+      "output": "微调",
+      "ms": 76.79,
+      "tokens": 3,
+      "tps": 114.47,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "回答多了个句号该不该判错",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 58.76,
+      "tokens": 2,
+      "tps": 159.16,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "把权重文件放哪儿才能被运行器识别",
+      "label": "部署",
+      "correct": false,
+      "output": "评测",
+      "ms": 60.88,
+      "tokens": 2,
+      "tps": 182.88,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "启动时报找不到分词器文件",
+      "label": "部署",
+      "correct": false,
+      "output": "评测",
+      "ms": 64.68,
+      "tokens": 2,
+      "tps": 118.22,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "loss一直不降该调步长吗",
+      "label": "微调",
+      "correct": true,
+      "output": "微调",
+      "ms": 66.12,
+      "tokens": 3,
+      "tps": 147.65,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "搜出来的内容总是跑题",
+      "label": "检索",
+      "correct": false,
+      "output": "评测",
+      "ms": 61.89,
+      "tokens": 2,
+      "tps": 199.51,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "如何压缩权重让它跑在iPhone上",
+      "label": "部署",
+      "correct": true,
+      "output": "部署",
+      "ms": 62.36,
+      "tokens": 2,
+      "tps": 115.81,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "不改参数怎么让回答参考今天的新资料",
+      "label": "检索",
+      "correct": false,
+      "output": "评测",
+      "ms": 57.3,
+      "tokens": 2,
+      "tps": 164.72,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "反传时能不能锁住原模型",
+      "label": "微调",
+      "correct": false,
+      "output": "评测",
+      "ms": 64.32,
+      "tokens": 2,
+      "tps": 149.93,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "想让模型固定输出标签该喂什么例子",
+      "label": "微调",
+      "correct": true,
+      "output": "微调",
+      "ms": 74.54,
+      "tokens": 3,
+      "tps": 105.52,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "能用苹果的图形核心加速生成吗",
+      "label": "部署",
+      "correct": true,
+      "output": "部署",
+      "ms": 58.6,
+      "tokens": 2,
+      "tps": 175.88,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "新加的手册为什么问不到",
+      "label": "检索",
+      "correct": true,
+      "output": "检索",
+      "ms": 67.35,
+      "tokens": 2,
+      "tps": 142.75,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "推理时首字迟迟不出现怎么办",
+      "label": "部署",
+      "correct": false,
+      "output": "评测",
+      "ms": 55.24,
+      "tokens": 2,
+      "tps": 184.14,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "电脑断掉网络还能生成文字吗",
+      "label": "部署",
+      "correct": true,
+      "output": "部署",
+      "ms": 62.04,
+      "tokens": 2,
+      "tps": 180.96,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "召回之后还能对候选段落二次排序吗",
+      "label": "检索",
+      "correct": false,
+      "output": "评测",
+      "ms": 61.65,
+      "tokens": 2,
+      "tps": 122.61,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "怎样知道模型在从没见过的提问上有没有进步",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 56.08,
+      "tokens": 2,
+      "tps": 169.24,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "怎么从几百篇日记中挑出最相关的两条",
+      "label": "检索",
+      "correct": true,
+      "output": "检索",
+      "ms": 61.78,
+      "tokens": 2,
+      "tps": 170.55,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "我想统计每个类别漏掉的比例",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 56.6,
+      "tokens": 2,
+      "tps": 177.79,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "想看哪些标签最容易互相搞错",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 62.9,
+      "tokens": 2,
+      "tps": 183.95,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "上次训练中断了如何恢复权重继续学",
+      "label": "微调",
+      "correct": true,
+      "output": "微调",
+      "ms": 76.61,
+      "tokens": 3,
+      "tps": 116.66,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "把检索关掉再比较得分有什么意义",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 54.23,
+      "tokens": 2,
+      "tps": 190.07,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "笔记被改过了要重建向量吗",
+      "label": "检索",
+      "correct": true,
+      "output": "检索",
+      "ms": 63.11,
+      "tokens": 2,
+      "tps": 192.79,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "一份80页的PDF应该拆成多长的片段",
+      "label": "检索",
+      "correct": true,
+      "output": "检索",
+      "ms": 61.54,
+      "tokens": 2,
+      "tps": 128.86,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "只让答案部分参与反向传播怎么写",
+      "label": "微调",
+      "correct": true,
+      "output": "微调",
+      "ms": 70.22,
+      "tokens": 3,
+      "tps": 128.28,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "低秩更新中的r怎么取",
+      "label": "微调",
+      "correct": true,
+      "output": "微调",
+      "ms": 73.04,
+      "tokens": 3,
+      "tps": 130.11,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "怎么证明新方案优于旧版本",
+      "label": "评测",
+      "correct": true,
+      "output": "评测",
+      "ms": 63.31,
+      "tokens": 2,
+      "tps": 119.64,
+      "peak_gb": 1.105
+    },
+    {
+      "query": "我的16G机器能装下多大的权重",
+      "label": "部署",
+      "correct": true,
+      "output": "部署",
+      "ms": 57.46,
+      "tokens": 2,
+      "tps": 186.65,
+      "peak_gb": 1.105
+    }
+  ]
+}

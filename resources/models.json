@@ -1,0 +1,111 @@
+{
+  "qwen": [
+    {
+      "name": "config.json",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "size": 659,
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23"
+    },
+    {
+      "name": "generation_config.json",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+      "size": 242,
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23"
+    },
+    {
+      "name": "merges.txt",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "size": 1671839,
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23"
+    },
+    {
+      "name": "model.safetensors",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "size": 988097824,
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23"
+    },
+    {
+      "name": "tokenizer.json",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "size": 7031645,
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "size": 7305,
+      "revision": "42b20c455bebea0819581177313a91e263bd2e04"
+    },
+    {
+      "name": "vocab.json",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "size": 2776833,
+      "revision": "13448952dbdab7a1627d0680ecd207535d889a23"
+    }
+  ],
+  "minicpm": [
+    {
+      "name": "chat_template.jinja",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "7451a05cf1e28a79d97d7c0bc951028c0b1915119bf9046acd06a0e3d931f47c",
+      "size": 9062,
+      "revision": "37a6219c41acaf0c4ba9d0e2e39bb29f82f2d6a4"
+    },
+    {
+      "name": "config.json",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "6a6509b646cb3169616c5ffc3196e7ccaf9d4d6bc17b266581d241a31c217714",
+      "size": 726,
+      "revision": "e39ec782e826e2c66e8e88caa120b56e20441f11"
+    },
+    {
+      "name": "generation_config.json",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "92afd6424501426eddcf7e1542f013d19e5987544977b4ee7bd26359bd5fd2ab",
+      "size": 213,
+      "revision": "c04a5b409cd2ba53636b9c06a2ca38fce584979e"
+    },
+    {
+      "name": "model-00000-of-00001.safetensors",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "7ab8fd86563125929be78aeec8cb3969c7ed2ead3be1ab9d3ec0a9fa69c8660d",
+      "size": 2161290912,
+      "revision": "37a6219c41acaf0c4ba9d0e2e39bb29f82f2d6a4"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "162add042e75abc3d571c4a8679523fa4f1ffc55d1fea25fc6658a19d6e957ee",
+      "size": 18004,
+      "revision": "37a6219c41acaf0c4ba9d0e2e39bb29f82f2d6a4"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db",
+      "size": 551,
+      "revision": "37a6219c41acaf0c4ba9d0e2e39bb29f82f2d6a4"
+    },
+    {
+      "name": "tokenizer.json",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81",
+      "size": 9894271,
+      "revision": "37a6219c41acaf0c4ba9d0e2e39bb29f82f2d6a4"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "repo": "OpenBMB/MiniCPM5-1B",
+      "sha256": "094efb3cf1ff412284cc5945fc99dff58673a912760d04483a04aa1c716f66fd",
+      "size": 94416,
+      "revision": "37a6219c41acaf0c4ba9d0e2e39bb29f82f2d6a4"
+    }
+  ]
+}

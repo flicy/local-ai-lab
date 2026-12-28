@@ -1,0 +1,6 @@
+qwen 16 [6, 1, 1, 8] valid format 28
+minicpm 3 [3, 0, 0, 0] valid format 8
+lora 23 [5, 5, 6, 7] valid format 32
+updated tensors 168 / 168 parameters 2199552
+0000048_adapters.safetensors a8a22baf8c4af7aefa8d941e861a1c481d5bf57995a3c37414c9eef6a9eec06b
+adapters.safetensors e988a13827617d42a10a0393a5c138e2730273c22222a5db8da2c4b1d00b8548
