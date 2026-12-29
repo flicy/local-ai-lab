@@ -1,6 +1,6 @@
 # Local AI Lab
 
-[中文指南](README.zh-CN.md) · [Lab notebook](https://flicy.github.io/ccgrowth/local-ai-lab/) · [Experiment 01](docs/experiment.md) · [12-week plan](docs/roadmap.md) · [Research & exercises (中文)](docs/reading.md)
+[中文指南](README.zh-CN.md) · [Lab notebook](https://flicy.github.io/ccgrowth/local-ai-lab/) · [Experiment 01](docs/experiment.md) · [12-week plan](docs/roadmap.md) · [Research & exercises (中文)](docs/reading.md) · [Day 01 · Weight audit](docs/weights.md)
 
 Can a small language model route a technical question to the right shelf? This Apple Silicon experiment compares two checkpoints on a synthetic Chinese routing task. Each prompt asks for one of four labels. We count exact matches after trimming whitespace.
 
