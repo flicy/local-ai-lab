@@ -1,0 +1,37 @@
+{
+  "mode": "practice",
+  "mlx_lm": "0.32.2",
+  "mlx": "0.33.0",
+  "validation_examples": 16,
+  "train_file": "2adcc644202c59b0185a3ae9f353e1d02c755d41413b2809aaba4a9c3286b4bc",
+  "valid_file": "ac39a04332442ada7232747ad3f3345b3a08a5454335cc13f3516a8a4dbc8789",
+  "events": [
+    {
+      "kind": "validation",
+      "updates": 0,
+      "display": 1,
+      "loss": 6.253909111022949
+    },
+    {
+      "kind": "validation",
+      "updates": 7,
+      "display": 8,
+      "loss": 0.3556528389453888
+    },
+    {
+      "kind": "training",
+      "updates": 8,
+      "loss": 1.7919820547103882,
+      "peak_gb": 2.224610798
+    }
+  ],
+  "checkpoints": [
+    {
+      "updates": 8,
+      "tensors": 168,
+      "parameters": 2199552,
+      "sha256": "fd44953942bfb84666486906de101e03512bd21e5f7c7c9e694d58cde35e87bb",
+      "validation_loss": 0.21008291840553284
+    }
+  ]
+}

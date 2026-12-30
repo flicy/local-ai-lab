@@ -30,7 +30,7 @@ python3 scripts/compare_routes.py
 
 从 [Shengding Hu](https://shengdinghu.github.io/) 和 [Yuge Tu](https://tuyuge.github.io/) 等人的 [MiniCPM 论文](https://arxiv.org/abs/2404.06395)找两处。先看作者怎样在较小规模上检验训练选择，再看 Warmup–Stable–Decay 如何把学习率分成升高、稳定和下降三段。
 
-**在 Mac 上做**　打开[训练日志](../results/training.txt)，圈出第 80 和 96 步的验证损失。第 80 步更低，能直接发布它的测试分数吗？先看[配置](../training/lora.yaml)里的评估与保存间隔。每 16 步评估，每 48 步保存，这一轮没有第 80 步权重。下一轮先定保存和选模规则，再看测试集。原论文研究的预训练策略仍需在小规模微调上另做对照。
+**在 Mac 上做**　打开[训练日志](../results/training.txt)，圈出标为 80 和 96 的验证行。它们分别发生在更新 79 和 95 次后。哪一份能从存档取回？按[原配置](../training/lora.yaml)每 48 次更新后保存，只有 48 和 96 次的权重。先做[重载验证](lora-practice.md)，再讨论选模。原论文里的预训练策略仍需在小规模微调上另做对照。
 
 ### 2　想省内存，先辨认自己在训练什么
 

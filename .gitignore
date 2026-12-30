@@ -13,3 +13,6 @@ private/
 *.log
 __pycache__/
 .DS_Store
+
+# Independent practice runs may include local paths and adapter configuration.
+/experiments/practice-*/

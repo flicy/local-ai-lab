@@ -1,0 +1,25 @@
+{
+  "mode": "audit",
+  "mlx_lm": "0.32.2",
+  "mlx": "0.33.0",
+  "validation_examples": 16,
+  "train_file": "2adcc644202c59b0185a3ae9f353e1d02c755d41413b2809aaba4a9c3286b4bc",
+  "valid_file": "ac39a04332442ada7232747ad3f3345b3a08a5454335cc13f3516a8a4dbc8789",
+  "events": [],
+  "checkpoints": [
+    {
+      "updates": 48,
+      "tensors": 168,
+      "parameters": 2199552,
+      "sha256": "a8a22baf8c4af7aefa8d941e861a1c481d5bf57995a3c37414c9eef6a9eec06b",
+      "validation_loss": 0.2571585178375244
+    },
+    {
+      "updates": 96,
+      "tensors": 168,
+      "parameters": 2199552,
+      "sha256": "e988a13827617d42a10a0393a5c138e2730273c22222a5db8da2c4b1d00b8548",
+      "validation_loss": 0.15629218518733978
+    }
+  ]
+}

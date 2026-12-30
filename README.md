@@ -12,6 +12,10 @@ Can a small language model route a technical question to the right shelf? This A
 
 Ten answers improved and three regressed. The adapter also reduced an open-ended answer to a single label. The local assistant therefore uses the adapter only for routing and checks a base-model excerpt against the source card. These small, prompt-sensitive results cannot rank general model quality.
 
+## Practice without replacing the first run
+
+With the local Qwen model and pinned dependencies ready, run `python scripts/practice_lora.py --steps 8`. Each invocation gets its own output directory. The [walkthrough](docs/lora-practice.md) separates pre-update validation from evaluating the saved adapter. After 96 updates, the reloaded adapter scored 0.156292 validation loss on 16 examples.
+
 ## Reproduce
 
 Use Python 3.12 on a Metal-capable Mac. Run in a fresh clone to avoid replacing earlier outputs. Check model licenses before downloading about 3.2 GB from ModelScope.

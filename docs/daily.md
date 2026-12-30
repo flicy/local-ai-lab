@@ -398,55 +398,55 @@
 
 [阅读材料](https://github.com/flicy/local-ai-lab/blob/main/training/lora.yaml) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d37)
 
-### 第 38 天　另存输出路径并跑 8 步冒烟测试
+### 第 38 天　先在独立目录跑 8 步 LoRA
 
-**动手**　在独立实验副本复制 lora.yaml，设 iters 为 8，adapter_path 指向全新目录。用 mlx_lm.lora --config 加新配置文件名启动，单独留日志。
+**动手**　在准备好模型的项目根目录运行 python scripts/practice_lora.py --steps 8。先读 training/lora.yaml 中的批量和 rank，再打开终端打印的新目录。
 
-**完成标志**　确认训练能读入样本、完成八步并产生新适配器。失败就记下最后一个成功步骤。
+**完成标志**　找到 events.jsonl、8 步存档和 report.json，写下实际的重载验证值。失败时记录最后成功的步骤。
 
 **自测**　八步跑通能证明分类效果已经提高吗？
 
-[阅读材料](https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d38)
+[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/lora-practice.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d38)
 
-### 第 39 天　检查显存与 loss
+### 第 39 天　同一次短训练，为什么有三种损失？
 
-**动手**　在八步日志中找损失与内存记录，对照首轮 training.txt。若缺少峰值，标明缺项，再为下次确定采样方法。
+**动手**　在 8 步实验中对照验证行、训练行和重载读数。再看 training 记录中的 peak_gb，写明记录时点和统计范围。
 
-**完成标志**　分开写训练损失、验证损失、峰值内存和各自的采样时间。
+**完成标志**　标明每个读数来自哪份数据、做完几次更新，以及峰值内存的单位。
 
-**自测**　为什么不能把日志里相邻两行训练损失和验证损失直接相减判断过拟合？
+**自测**　为什么不能把相邻的训练损失和验证损失直接相减判断过拟合？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/results/training.txt) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d39)
+[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/lora-practice.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d39)
 
 ### 第 40 天　按原配置复现 96 步
 
-**动手**　在干净副本按原配置跑 96 步，保留 seed、批量、数据和学习率，输出路径另设。先核对磁盘空间，避免覆盖八步实验。
+**动手**　确认磁盘空间和版本后运行 python scripts/practice_lora.py --steps 96。沿用原种子、学习率、批量和 rank，输出单独保存。
 
-**完成标志**　保存独立日志、运行环境和检查点清单。对照第 48 与第 96 步文件是否齐全。
+**完成标志**　保存与 8 步实验不同的报告路径，并找到更新 48 与 96 次后保存的文件。
 
-**自测**　固定随机种子后，为什么还要保留软件版本和硬件信息？
+**自测**　固定随机种子后，为什么还需要记录软件和设备信息？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/training/lora.yaml) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d40)
+[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/lora-practice.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d40)
 
 ### 第 41 天　重载适配器并核对张量变化
 
-**动手**　在首轮仓库运行 python scripts/verify.py，核对 48 和 96 步张量。再在复现实验副本中加载自己的适配器，跑一条固定问题。
+**动手**　运行 python scripts/verify.py 核对首轮 48 和 96 步张量。对照新一轮 report.json 与 results/checkpoint-audit.json，按练习说明重载自己的适配器跑同一条固定问题。
 
-**完成标志**　记下变化张量数、总张量数、参数量和重载输出，明确各自来自哪一轮。
+**完成标志**　分别记录每轮的变化张量数、总张量数、参数量和重载输出。存档是否相同用校验值核对。
 
-**自测**　张量发生变化可以证明学习发生了什么，又不能证明什么？
+**自测**　文件内容一致与模型在新问题上更好，分别需要什么证据？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/scripts/verify.py) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d41)
+[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/lora-practice.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d41)
 
 ### 第 42 天　最低验证损失对应的权重还在吗？
 
-**动手**　从原始日志提取标有 val 的七行，按真实步数画折线。标出最低点和实际保存的检查点，保持测试集封存。
+**动手**　从原始日志提取七个 val 值。按已完成更新次数画折线，另标重载后得到的两个点。测试集继续封存。
 
-**完成标志**　核对第 80 与 96 步的两个验证值，提出下次保存策略。
+**完成标志**　说明日志的 80 和 96 两个编号对应的实际更新次数，给出下轮保存与选模办法。
 
-**自测**　如果最低点在第 80 步，而磁盘只有 48 与 96 步，能直接取回第 80 步的适配器吗？
+**自测**　最低的日志读数出现在 79 次更新后。磁盘只有 48 和 96 次的存档，还能取回那个状态吗？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/results/training.txt) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d42)
+[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/lora-practice.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d42)
 
 ## 第 7 周　评测与反例
 
