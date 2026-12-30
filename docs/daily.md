@@ -8,25 +8,25 @@
 
 从输入到输出，先留下可复现证据
 
-### 第 01 天　同样 24 层，权重为什么差了一倍多？
+### 第 01 天　听完北京八场分享，我该把哪个任务交给本地小模型？
 
-**动手**　分别查 qwen 和 minicpm 的 config.json。对照 num_hidden_layers、hidden_size、torch_dtype、tie_word_embeddings。
+**动手**　先选一件常返工的事，写下输入、期待输出、出错时由谁处理。对照补测的第 1、2 题，自己先分栏，再看原模型和微调后的答案。最后对比两份模型的层数与精度，记录运行环境。
 
-**完成标志**　记录两行结果，再用权重文件头核对。两份都是 24 层 BF16，隐藏宽度分别是 896 和 1536。
+**完成标志**　留下一张任务卡、两条判分理由和两行模型配置。6 道补测单列，不并入原来的 32 道题。
 
-**自测**　把 130,560 × 1536 个 BF16 数值另存一份，需要多少 MB？按一百万字节计。
+**自测**　分词器配置缺失和比较分词效果为什么要分到不同栏目？如果只能自动化其中一步，你会怎样验收？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/weights.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d1)
+[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/docs/field-test.md) · [权重拆解](weights.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d1)
 
-### 第 02 天　你输入的一句话，模型实际看到了什么？
+### 第 02 天　同样是 96 个 token，为什么答案变了？
 
-**动手**　把同一个问题依次经过 chat、apply_chat_template 和 encode。用箭头标出每次得到的是对象、文字还是数字。
+**动手**　先猜第 4 题该归哪栏。把原规则从 system 移到 user，比较两次输入。再用第 1 题沿着 chat、apply_chat_template 和 encode 追一遍消息、文字和编号，不便运行时可打开交互练习。
 
-**完成标志**　画出从原始提问到输出标签的一条路径，注明系统指令进入的位置。
+**完成标志**　记录第 4 题两次的输入长度、第一个不同的编号和两版模型的回答。说明只看总长度会漏掉什么。
 
-**自测**　为什么模板已加过特殊符号，编码时还要检查 add_special_tokens？
+**自测**　只传用户问题，模板还会加什么？怎样确认分两步编码和直接分词得到的编号完全相同？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/lab.py) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d2)
+[阅读材料](https://flicy.github.io/ccgrowth/local-ai-lab/template.html) · [代码和记录](chat-template.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d2)
 
 ### 第 03 天　跑一次 Qwen，准确率该怎么算？
 

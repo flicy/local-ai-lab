@@ -1,6 +1,6 @@
 # Local AI Lab · 本地智能实验室
 
-[English](README.md) · [学习专栏](https://flicy.github.io/ccgrowth/local-ai-lab/) · [12 周练习](docs/roadmap.md) · [首轮实验](docs/experiment.md) · [研究者原文与 6 组练习](docs/reading.md) · [共学 01 · 权重拆解](docs/weights.md)
+[English](README.md) · [学习专栏](https://flicy.github.io/ccgrowth/local-ai-lab/) · [12 周练习](docs/roadmap.md) · [首轮实验](docs/experiment.md) · [研究者原文与 6 组练习](docs/reading.md) · [共学 01 · 六题诊断](docs/field-test.md) · [共学 02 · 对话模板](docs/chat-template.md) · [权重拆解](docs/weights.md)
 
 第一次实验从一个具体问题开始。让本地小模型把技术问题分到四栏，能否帮笔记助手更快找准资料？
 
