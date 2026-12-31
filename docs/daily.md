@@ -28,15 +28,15 @@
 
 [阅读材料](https://flicy.github.io/ccgrowth/local-ai-lab/template.html) · [代码和记录](chat-template.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d2)
 
-### 第 03 天　跑一次 Qwen，准确率该怎么算？
+### 第 03 天　「向量查找」算答对吗？给 Qwen 的 32 道题判分
 
-**动手**　先复制实验目录或备份 results，再跑基线。用输出逐题核对栏目与参考答案，追一条额外解释导致的失分。
+**动手**　先判第 27 题。在交互页开关「向量查找 → 检索」，找出唯一改变的题，再看第 25 题。用脚本复算，已装 MLX 和权重时再用 --rerun 独立重跑。
 
-**完成标志**　保留本轮独立的结果文件，列出格式合规数、严格命中数及总题数。
+**完成标志**　写出合规数、严格答对数、加别名后归对数和总题数。保留复算记录或独立结果，解释为什么分数变化不能证明模型进步。
 
-**自测**　说对了大意，为什么程序仍会判错？
+**自测**　如果题目问的是怎样评估向量查找的命中率，看到同样的回答，还能直接归入检索吗？
 
-[阅读材料](https://github.com/flicy/local-ai-lab/blob/main/lab.py) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d3)
+[阅读材料](https://flicy.github.io/ccgrowth/local-ai-lab/grading.html) · [代码和记录](grading.md) · [本日练习](https://flicy.github.io/ccgrowth/local-ai-lab/daily.html#d3)
 
 ### 第 04 天　换成 MiniCPM，同一道题有何变化？
 
